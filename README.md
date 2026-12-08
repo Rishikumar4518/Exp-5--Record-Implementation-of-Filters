@@ -35,9 +35,9 @@ End the program.
 
 ## Program
 
-**Developed By:** KAMLESH P
+**Developed By:** RISHI KUMAR E V
 
-**Register Number:** 212225240067
+**Register Number:** 212225230227
 
 ## 1. Smoothing Filters
 
